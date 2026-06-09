@@ -1,0 +1,7 @@
+/* Estilo próprio - complementa o Bootstrap */
+body { background: #f6f8fb; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; }
+header h1 a:hover { opacity: .9; }
+.card { border: none; border-radius: 10px; }
+.card-title { color: #0d6efd; }
+footer { color: #6c757d; }
+.table thead th { background: #e9eef7; }
